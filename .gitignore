@@ -1,0 +1,26 @@
+# Build output
+build/
+
+# macOS
+.DS_Store
+
+# Xcode (in case one is added later)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Misc
+*.swp
+*~
